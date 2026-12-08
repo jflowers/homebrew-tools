@@ -1,7 +1,7 @@
 # Written by jflowers/gh-hud's release (jflowers/ship mac-app-release.yml). Edits are overwritten.
 cask "gh-hud" do
-  version "0.3.53"
-  sha256 "5231e358974c58b1821f7d3e419fe9ec07dd19611fcca1bfeb328d8021f51085"
+  version "0.3.54"
+  sha256 "1312cc004118302a47a8bdfe53f3d58a0854ccb3d130e2d59601b1ee2456f1c0"
 
   url "https://github.com/jflowers/gh-hud/releases/download/v#{version}/gh-hud-app_#{version}.zip"
   name "gh-hud"
