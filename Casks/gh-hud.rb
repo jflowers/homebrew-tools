@@ -1,7 +1,7 @@
 # Written by jflowers/gh-hud's release (jflowers/ship mac-app-release.yml). Edits are overwritten.
 cask "gh-hud" do
-  version "0.5.0"
-  sha256 "b072d2ece3c3ae7cf366c825617815c0c9c1abd1794f8928ff45f2cae7e0301b"
+  version "0.5.1"
+  sha256 "936c10607148503ae3fcc810739a8af0cab59db78140705fb8fd9f59467b5b89"
 
   url "https://github.com/jflowers/gh-hud/releases/download/v#{version}/gh-hud-app_#{version}.zip"
   name "gh-hud"
@@ -13,7 +13,7 @@ cask "gh-hud" do
     strategy :github_latest
   end
 
-  depends_on macos: ">= :sonoma"
+  depends_on macos: :sonoma
 
   app "gh-hud.app"
 end
