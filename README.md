@@ -13,4 +13,4 @@ brew install <tool>
 
 | Tool | Description |
 |------|-------------|
-| [get-out](https://github.com/jflowers/get-out) | Export Slack messages to Google Docs |
+| [gh-hud](https://github.com/jflowers/gh-hud) | Dashboard for GitHub work and coding agents, a client of the gh-hud hub (macOS app) |
